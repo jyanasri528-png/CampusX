@@ -1,0 +1,97 @@
+/* ============================================================================
+ * Vishnu Engineering College — Design Tokens (Navy Blue, White & Purple)
+ * Supports Crisp Academic Light Mode & Deep Midnight Dark Mode
+ * ============================================================================ */
+
+:root {
+  /* Brand Palette */
+  --navy-950: #050d21;
+  --navy-900: #0a1b44;
+  --navy-800: #112961;
+  --navy-700: #1b3d8f;
+  --navy-600: #2852b5;
+
+  --purple-700: #5b21b6;
+  --purple-600: #6d28d9;
+  --purple-500: #7c3aed;
+  --purple-400: #a78bfa;
+  --purple-200: #ddd6fe;
+  --purple-100: #ede9fe;
+  --purple-50: #f5f3ff;
+
+  /* Semantic Status */
+  --success: #059669;
+  --success-bg: #d1fae5;
+  --warning: #d97706;
+  --warning-bg: #fef3c7;
+  --danger: #e11d48;
+  --danger-bg: #ffe4e6;
+  --info: #0284c7;
+  --info-bg: #e0f2fe;
+
+  /* Fonts */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Light Surfaces */
+  --bg-page: #f4f6fc;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #eef2fa;
+  --bg-glass: rgba(255, 255, 255, 0.88);
+  --border: #dfe5f2;
+  --border-strong: #c6d0e6;
+
+  --text-primary: #0a1b44;
+  --text-secondary: #37476d;
+  --text-muted: #64748b;
+
+  --sidebar-bg: #081636;
+  --sidebar-text: #c9d5f4;
+  --sidebar-muted: #7f94c4;
+  --sidebar-hover: rgba(124, 58, 237, 0.18);
+  --sidebar-active: linear-gradient(135deg, #6d28d9 0%, #4338ca 100%);
+
+  --hero-gradient: linear-gradient(135deg, #06122f 0%, #0d2154 48%, #4c1d95 100%);
+  --card-shadow: 0 4px 18px rgba(10, 27, 68, 0.06);
+  --card-shadow-hover: 0 14px 34px rgba(10, 27, 68, 0.12);
+  --purple-shadow: 0 10px 24px rgba(109, 40, 217, 0.28);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --sidebar-width: 266px;
+  --topbar-height: 70px;
+  --container-max: 1280px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease);
+  --transition-base: 260ms var(--ease);
+}
+
+[data-theme='dark'] {
+  --bg-page: #050c1d;
+  --bg-surface: #0d1836;
+  --bg-surface-alt: #13224a;
+  --bg-glass: rgba(10, 22, 50, 0.88);
+  --border: #1e3264;
+  --border-strong: #2d4787;
+
+  --text-primary: #f1f5ff;
+  --text-secondary: #c5d1ef;
+  --text-muted: #8ea1c9;
+
+  --success-bg: rgba(5, 150, 105, 0.22);
+  --warning-bg: rgba(217, 119, 6, 0.22);
+  --danger-bg: rgba(225, 29, 72, 0.22);
+  --info-bg: rgba(2, 132, 199, 0.22);
+  --purple-100: rgba(124, 58, 237, 0.24);
+  --purple-50: rgba(124, 58, 237, 0.13);
+
+  --sidebar-bg: #040a1a;
+  --hero-gradient: linear-gradient(135deg, #040917 0%, #0d1e4a 50%, #3b1775 100%);
+  --card-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  --card-shadow-hover: 0 16px 38px rgba(0, 0, 0, 0.48);
+}
